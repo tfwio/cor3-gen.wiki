@@ -33,6 +33,9 @@ When the template (output) is being generated, a database-name becomes the curre
 All tags are defined in [TableElement.cs](https://github.com/tfwio/cor3-gen/blob/master/source/GenaratorLib/Source/Elements/TableElement.cs#L468-L574).
 All tags are enclosed in the same tag-syntax as the others `$([tagname])`.
 
+## Field-Level Tags
+
+
 <table>
 <tr>
 <th>Tag</th>
@@ -265,8 +268,6 @@ All tags are enclosed in the same tag-syntax as the others `$([tagname])`.
 <td></td>
 </tr>
 </table>
-
-## Field-Level Tags
 
 This is not a complete list of the template-tags...  Just a list of the tags that I tend to forget.
 
