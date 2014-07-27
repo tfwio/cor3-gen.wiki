@@ -1,4 +1,4 @@
-DRAFT
+[DRAFT — This page is a work in progress]
 
 There are two parts to each template: Table-Level and Field-Level.  The tags available to the Table-level are present within the field-level, and not the other way around within XML (*.xtpl)
 
