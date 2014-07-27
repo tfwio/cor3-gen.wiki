@@ -26,12 +26,8 @@ When the template (output) is being generated, a database-name becomes the curre
 
     $(TableTemplate)
 
-## Table-Level Tags
 
-All tags are defined in [TableElement.cs](https://github.com/tfwio/cor3-gen/blob/master/source/GenaratorLib/Source/Elements/TableElement.cs#L468-L574).
-All tags are enclosed in the same tag-syntax as the others `$([tagname])`.
-
-## Gobal Tags
+## Global Tags
 
 <table>
 <thead>
@@ -59,6 +55,12 @@ All tags are enclosed in the same tag-syntax as the others `$([tagname])`.
 </tr>
 </tbody>
 </table>
+
+## Table-Level Tags
+
+All tags are defined in [TableElement.cs](https://github.com/tfwio/cor3-gen/blob/master/source/GenaratorLib/Source/Elements/TableElement.cs#L468-L574).
+All tags are enclosed in the same tag-syntax as the others `$([tagname])`.
+
 ## Field-Level Tags
 
 Most of these tags are on the design view within the application with an exception to the alternative representations of case, and the 'clean' versions of some of the data-field or data-table names.  There are a few simple transformations made by way of using such as the alternative tags.
