@@ -1,16 +1,5 @@
 Welcome to the cor3-gen wiki!
 
-----
-
-## issue (bug/feat) tracking – target semantics
-
-On the [issues](https://github.com/tfwio/cor3-gen/issues) page, the following semantics are used.
-
-- `[gt]` — GeneratorTool source directory
-- `[gl]` — GeneratorLib source directory
-- The last source directory is "the legacy app"
-- ... — other semantics will be listed here as they are used in the future.
-
 ## Compiling
 
 **SharpDevelop** — [build.sharpdevelop.net/BuildArtefacts](http://build.sharpdevelop.net/BuildArtefacts/)
