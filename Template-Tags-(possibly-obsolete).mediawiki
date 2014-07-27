@@ -1,4 +1,7 @@
+The following content is from an old, local MediaWiki journal/docs (on my local machine) with a semi-completed table of tag-names.
+
 == Table-Figure 1: Field-Element Spec ==
+
 {| border='1' style='v-align: top; border-collapse: collapse; border: 1px solid gray;'
 |+ Field-Element Spec
 ! Name
