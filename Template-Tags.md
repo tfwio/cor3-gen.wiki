@@ -2,8 +2,6 @@ DRAFT
 
 There are two parts to each template: Table-Level and Field-Level.  The tags available to the Table-level are present within the field-level, and not the other way around within XML (*.xtpl)
 
-
-
 The most important construct of this tool is the TableTemplate semantic which allows for `transclusion` of other templates as applied to your defined data-schematic.
 
 ## TableTemplate (tag)
@@ -35,6 +33,11 @@ All tags are enclosed in the same tag-syntax as the others `$([tagname])`.
 
 ## Field-Level Tags
 
+Most of these tags are on the design view within the application with an exception to the alternative representations of case, and the 'clean' versions of some of the data-field or data-table names.  There are a few simple transformations made by way of using such as the alternative tags.
+
+A **friendly** version of a name might be applied to a table-name, field-name or alias.  Quite simply, we call a string extension method from [cor3.data/blob/master/Extensions/System.FieldStringExtension.cs](https://github.com/tfwio/cor3.data/blob/master/Extensions/System.FieldStringExtension.cs#L174) is called.
+
+Currently, documentation on this needs work and the general semantics are defined and un-documented formally, until its gotten to...
 
 <table>
 <tr>
