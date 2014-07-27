@@ -4,7 +4,7 @@ There are two parts to each template: Table-Level and Field-Level.  The tags ava
 
 The most important construct of this tool is the TableTemplate semantic which allows for `transclusion` of other templates as applied to your defined data-schematic.
 
-## TableTemplate (tag)
+## TableTemplate tag
 
     $(TableTemplate,my.template.name[, FixedTable|$(TableName)][, TableName])
 
@@ -68,6 +68,8 @@ Most of these tags are on the design view within the application with an excepti
 A **friendly** version of a name might be applied to a table-name, field-name or alias.  Quite simply, we call a string extension method from [cor3.data/blob/master/Extensions/System.FieldStringExtension.cs](https://github.com/tfwio/cor3.data/blob/master/Extensions/System.FieldStringExtension.cs#L174) is called.
 
 Currently, documentation on this needs work and the general semantics are defined and un-documented formally, until its gotten to...
+
+[Here](https://github.com/tfwio/cor3-gen/wiki/TemplateTags:-old-mediawiki-docs;-possibly-obsolete) is another version of this particular table (from an old local mediawiki post).
 
 <table>
 <tr>
