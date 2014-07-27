@@ -1,5 +1,8 @@
 ## Compiling
 
+Targeting Windows Vista/7/8
+
+This project is built against Microsoft.NET Framework v4.5 and compatible tools.  Any tool-chain that harnesses MSBUILD v5.0 using .NET v4.5 + NuGet package-manager should compile.  That means VisualStudio >= 2012 should work (including 'desktop' Express versions).
 **SharpDevelop** — [build.sharpdevelop.net/BuildArtefacts](http://build.sharpdevelop.net/BuildArtefacts/)
 
 To compile this application, we recommend using ICSharpCode.SharpDevelop v4 or v5.  Any version of VisualStudio equipped to handle .NET Framework v4.5 will do, though SharpDevelop is the tool of choice here, as it allows us to develop within the context of a variety of frameworks ranging from DOTNET v2.0–v4.5 (or perhaps v5.0).
