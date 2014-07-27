@@ -19,3 +19,7 @@ Instructions are not complete yet for compiling but if you have issues, feel fre
 - Once the above steps are completed, you should be able to compile GeneratorTool and Generator.Lib.
 
 AvalonDock and Fluent are not used by the feature "GeneralTool" project.  You can remove AvalonDock, Fluent and the project simply named "Generator" in order to successfully compile.
+
+### Notes
+
+At a time, I had incorporated and/or referenced various versions of Microsoft Access runtime (ACE/OLEDB Connector), MySQL.NET (SqlServer is generally part of .NET default internals).  Currently there are several redistributables available for various versions of Microsoft Office/Access runtime, however have not implemented then Access types in the new version due to a new semantic strategy that hasn't taken root yet.  I would like SQLite and other modules to be external to the project which are currently compiled in, currently.
