@@ -1,0 +1,197 @@
+== Table-Figure 1: Field-Element Spec ==
+{| border='1' style='v-align: top; border-collapse: collapse; border: 1px solid gray;'
+|+ Field-Element Spec
+! Name
+! Source Element
+! width='275px'| Description
+! Example
+|-
+| Date
+| Current DateTime
+| Provides the date in a short format: <tt>{yy/MM/dd}</tt>
+| <tt></tt>
+|-
+| Time
+| Current DateTime
+| Provides time in a short format: <tt>{hh:mm tt}</tt>
+| <tt></tt>
+|-
+| DateTime
+| Current DateTime
+| Provides the full DateTime in the format: <tt>{yy/MM/dd hh:mm tt} or maybe {yyMMdd-hhmmss}</tt>
+| <tt></tt>
+|-
+| DataName
+| User Provided
+| Corresponds to the database->table->field entity.  This is required.
+| <tt></tt>
+|-
+| Name
+| (Used by parser)
+| Used for View or Linked tables in a view. (Alias for 'Alias')
+| <tt>$(Name)</tt>
+|-
+| DataNameC
+| DataName
+| See DataName.  Capitalized DataName.
+| <tt>‘order’ is interpreted as ‘Order’</tt>
+|-
+| DataAlias
+| (Used by parser)
+| Used for View or Linked tables in a view. (Alias for 'Alias')
+| <tt>$(Name)</tt>
+|-
+| CleanName,Nodash
+| DataName
+| Re-Formats DataName such as that any dash is removed and the name becomes camel-case.
+| <tt>‘camel-case’ = ‘camelCase’</tt>
+|-
+| FriendlyName
+| DataName
+| Alias: ‘CleanName,Nodash’
+| <tt>‘camel-case’ = ‘camelCase’</tt>
+|-
+| CleanName
+| DataName
+| Converts dashes to an underscore
+| <tt>‘data-field’ = ‘data_field’</tt>
+|-
+| FriendlyNameC
+| FriendlyName
+| Converts <tt>FriendlyName</tt> element to a Capitalized.
+| <tt></tt>
+|-
+| DataType
+| User Provided
+| The Data-Type-Specific Data-Type.  This depends on the type of database you are creating a map for such as Access, Ole, SqlServer and etc…
+| <tt>Variable</tt>
+|-
+| datatype
+| DataType
+| A lower case rendition of the data-type.  This was put here due to the similarity between (DotNet: System.NativeTypes) Native-Types such as 'Byte' vs 'byte', 'Single' vs 'single' and so fourth.
+| <tt></tt>
+|-
+| DataTypeNative
+| User Provided (required)
+| This is to provide a language construct that can be used to hard-code templates.
+| <tt></tt>
+|-
+| DataTypeNativeF
+| DataTypeNative
+| 1
+| <tt></tt>
+|-
+| datatypenative
+| DataTypeNative
+| 1
+| <tt></tt>
+|-
+| FlashDataType
+| (Automated) DataType|DataTypeNative
+| The only existing implementation of this type (to date) works with only SqlServer DataType fields.
+| <tt></tt>
+|-
+| FormatString
+| User Provided (optional)
+| If provided, this slot is reserved for use in formatting a particular data type.
+| <tt></tt>
+|-
+| MaxLMAX
+| (Automated)
+| <tt></tt>
+|-
+| nmax
+| (Automated)
+| 1
+| <tt></tt>
+|-
+| smax
+| (Automated)
+| 1
+| <tt></tt>
+|-
+| MaxLength
+| (Optional) User Provided
+| 1
+| <tt></tt>
+|-
+| CodeBlock
+| (Optional) User Provided
+| 1
+| <tt></tt>
+|-
+| BlockAction
+| (Optional) User Provided
+| 1
+| <tt></tt>
+|-
+| FormType
+| (Optional) User Provided
+| 1
+| <tt></tt>
+|-
+| FormTypeClean
+| (Automated)
+| 1
+| <tt></tt>
+|-
+| formtype
+| (Automated)
+| 1
+| <tt></tt>
+|-
+| IsString
+| (Automated)
+| 1
+| <tt></tt>
+|-
+| IsBool
+| (Automated)
+| 1
+| <tt></tt>
+|-
+| IsNum
+| (Automated)
+| 1
+| <tt></tt>
+|-
+| NativeNullType
+| (Automated)
+| 1
+| <tt></tt>
+|-
+| NativeNullValue
+| (Optional) User Provided
+| 1
+| <tt></tt>
+|-
+| max
+| (Required) User Provided
+| A designated number specifying the Maximum number of bytes allocated for a given string's storage capacity in the field.
+| <tt></tt>
+|-
+| UseFormat
+| (Optional) User Provided
+| 1
+| <tt></tt>
+|-
+| IsNullable
+| (Optional) User Provided
+| 1
+| <tt></tt>
+|-
+| DataTypeNullable
+| (Automated)
+| 1
+| <tt></tt>
+|-
+| Description
+| (Optional) User Provided
+| 1
+| <tt></tt>
+|-
+| DefaultValue
+| (Optional) User Provided
+| 1
+| <tt></tt>
+|}
