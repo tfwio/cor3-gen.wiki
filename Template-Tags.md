@@ -31,6 +31,34 @@ When the template (output) is being generated, a database-name becomes the curre
 All tags are defined in [TableElement.cs](https://github.com/tfwio/cor3-gen/blob/master/source/GenaratorLib/Source/Elements/TableElement.cs#L468-L574).
 All tags are enclosed in the same tag-syntax as the others `$([tagname])`.
 
+## Gobal Tags
+
+<table>
+<thead>
+<tr>
+<th>tag</th>
+<th>descriptor</th>
+<th>description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Date</td>
+<td>Current DateTime</td>
+<td>Provides the date in a short format: {yy/MM/dd}</td>
+</tr>
+<tr>
+<td>Time</td>
+<td>Current DateTime</td>
+<td>Provides time in a short format: {hh:mm tt}</td>
+</tr>
+<tr>
+<td>DateTime</td>
+<td>Current DateTime</td>
+<td>Provides the full DateTime in the format: {yy/MM/dd hh:mm tt} or maybe {yyMMdd-hhmmss}</td>
+</tr>
+</tbody>
+</table>
 ## Field-Level Tags
 
 Most of these tags are on the design view within the application with an exception to the alternative representations of case, and the 'clean' versions of some of the data-field or data-table names.  There are a few simple transformations made by way of using such as the alternative tags.
