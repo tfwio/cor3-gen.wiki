@@ -11,7 +11,7 @@ The most important construct of this tool is the TableTemplate semantic which al
 - Parameters
     - (1) Template-Name
     - (2) (optional) Table-Name
-    - Any number of tables may be specified, or (rather) by supplying the `$(TableName)` tag rather then a fixed name such as `"my-tablename"`, you can enable the template to support multiple assertions; for example:
+    - Any number of tables may be specified, or (rather) by supplying the `$(TableName)` tag rather then a fixed name such as `"my-tablename"`, you can enable the template to support multiple assertions.
     - as a rule of thumb, you should not use spaces or non-ascii characters within data-table or data-table-field names (of course).
 
 The following example has the first parameter specifying the template being used.  Each tag following specifies the table being applied to the template.
