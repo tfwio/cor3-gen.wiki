@@ -72,18 +72,20 @@ Currently, documentation on this needs work and the general semantics are define
 <table>
 <tr>
 <th>Tag</th>
-<th>Short Description</th>
+<th>Source Element</th>
 <th>Detail</th>
+<th>Transformation</th>
 </tr>
 <tr>
 <td>DataName</td>
-<td></td>
+<td>User Provided</td>
+<td>Corresponds to the database->table->field entity. This is required.</td>
 <td></td>
 </tr>
 <tr>
 <td>dataname</td>
-<td></td>
-<td></td>
+<td>DataName</td>
+<td>A lowercase version of `DataName`</td>
 </tr>
 <tr>
 <td>DataNameC</td>
