@@ -16,16 +16,24 @@ The most important construct of this tool is the TableTemplate semantic which al
 
 The following example has the first parameter specifying the template being used.  Each tag following specifies the table being applied to the template.
 
+```csharp
     $(TableTemplate: myTemplate, table1, table2, table3)
+```
 
 When the above template syntax is used, it may be applied to a template such as the one below:
-    
+
+```csharp
+    // why doesn't this make any sense?
+    // please ignore this.  I think I should have put a actual template here.
     $(TableTemplate: $(TableName))
+```
 
 When the template (output) is being generated, a database-name becomes the current context, and is applied to a given template:
 
+    // this is another unwritten template (please ignore it)
     $(TableTemplate)
 
+> Apologies for the shoddy templates up there, there are working configuration files in the project directory [`/gen/Schematics`](https://github.com/tfwio/cor3-gen/tree/master/source/gen/Schematics).
 
 ## Global Tags
 
