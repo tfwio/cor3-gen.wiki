@@ -93,6 +93,13 @@ Currently, documentation on this needs work and the general semantics are define
 <td></td>
 </tr>
 <tr>
+<td>DataNameQ</td>
+<td>...</td>
+<td>Same as DataName, however converts value 'id', 'Id' or 'ID' to 'xid'.  
+This is particularly useful for scenarios where 'id' (keyword) is reserved for other uses and the field-name might conflict---so we would know to rather use 'xid'.</td>
+<td></td>
+</tr>
+<tr>
 <td>dataname</td>
 <td>DataName</td>
 <td>A lowercase version of `DataName`</td>
